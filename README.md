@@ -1,13 +1,14 @@
-# JuegoDelAhorcado
+# 🎮 JuegoDelAhorcado
 
 Desarrollo del juego del ahorcado
 
-Aprendizaje Autónomo 2
+## 📋 Información del proyecto
 
-Gualotuña Loya Esteban Josue
+* **📚 ** Aprendizaje Autónomo 2
+* **👨‍💻 ** Gualotuña Loya Esteban Josue
+* **🎓 ** Universidad Internacional del Ecuador (UIDE)
+* **💻 ** Asignatura:** Lógica de programación
+* **📅 ** 6 de diciembre del 2026
 
-Universidad Internacional del Ecuador-UIDE
+---
 
-Lógica de programación
-
-6 de diciembre del 2026
