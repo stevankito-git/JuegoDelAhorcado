@@ -14,18 +14,24 @@ Desarrollo del juego del ahorcado
 
 # Descripción del proyecto
 
-El Juego del Ahorcado es una aplicación desarrollada en Python que permite al usuario jugar al tradicional juego de adivinar palabras mediante una interfaz gráfica diseñada con Tkinter.
+El Juego del Ahorcado es un juego desarrollada en Python que permite al usuario jugar el juego tradicional del Ahorcado mediante una interfaz gráfica diseñada con Tkinter.
 El programa selecciona aleatoriamente una palabra según el nivel de dificultad elegido. El jugador debe descubrirla ingresando letras o intentando adivinar la palabra completa antes de quedarse sin intentos.
-La aplicación cuenta con una interfaz sencilla, colores agradables y elementos visuales que permiten interactuar fácilmente con el juego.
+La aplicación cuenta con una interfaz sencilla con colores agradables y elementos visuales que permiten interactuar fácilmente con el juego.
+
+# Problemática
+
+El juego tradicional del Ahorcado requiere llevar un control de las palabras, las letras utilizadas y los intentos disponibles durante cada partida pero requieren que otra persona seleccione las palabras, compruebe las respuestas y controle los intentos.
+Por esta razón, se desarrolló un programa que automatiza estas actividades, permitiendo seleccionar palabras aleatorias, comprobar las respuestas del jugador y mostrar visualmente el progreso del juego, buscando facilitar el desarrollo de cada partida mediante una interfaz gráfica que organiza la información y permite al usuario interactuar de forma sencilla.
 
 # Objetivo general
 
-Desarrollar un programa interactivo que permita jugar al Ahorcado mediante una interfaz gráfica, utilizando Python y la biblioteca Tkinter. El programa busca ofrecer una experiencia sencilla y agradable para el usuario, incorporando diferentes niveles de dificultad, selección aleatoria de palabras y un sistema de control de intentos. Además de aplicar los conocimientos adquiridos en lógica de programación.
+Desarrollar un programa interactivo que permita jugar al Ahorcado mediante una interfaz gráfica, utilizando Python y la biblioteca Tkinter. El programa busca ofrecer una experiencia sencilla y agradable para el usuario, incorporando diferentes niveles de dificultad, selección aleatoria de palabras y un sistema de control de intentos. La incorporación de tres niveles de dificultad busca ofrecer diferentes grados de desafío, permitiendo que el usuario elija cómo desea jugar aplicando los conocimientos de lógica de programación de manera práctica
 
 # Herramientas utilizadas
 
 *	Lenguaje de programación: Python.
 *	Versión de Python: 3.14.10.
+*	Diagramas: Raptor y drawio
 *	Biblioteca gráfica: Tkinter.
 *	Editor de código: Visual Studio Code.
 *	Repositorio: GitHub.
